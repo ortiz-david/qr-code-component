@@ -1,0 +1,46 @@
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+      flex-direction: column;
+}
+div{
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center; 
+    max-width: 280px;
+    
+}
+.image-qr-code {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin:  5px auto 20px auto;
+    border-radius: 10px;    
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: hsl(218, 44%, 22%);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+div p {
+    font-size: 15px;
+    font-weight: 400;
+    color: hsl(220, 15%, 55%);
+    margin-bottom: 1.5rem;
+}
+footer  {
+font-size: 11px; 
+text-align: center;
+color: hsl(228, 45%, 44%);
+margin-top: 2rem;
+
+}
